@@ -24,7 +24,7 @@ Over the past six months, through building and iterating on real agent systems, 
 
 A progressive tutorial that demystifies AI coding agents like Kode, Claude Code, and Cursor Agent.
 
-**5 versions, ~1100 lines total, each adding one concept:**
+**6 versions, ~1200 lines total, each adding one concept:**
 
 | Version | Lines | What it adds | Core insight |
 |---------|-------|--------------|--------------|
@@ -33,6 +33,7 @@ A progressive tutorial that demystifies AI coding agents like Kode, Claude Code,
 | [v2](./v2_todo_agent.py) | ~300 | Todo tracking | Explicit planning |
 | [v3](./v3_subagent.py) | ~450 | Subagents | Divide and conquer |
 | [v4](./v4_skills_agent.py) | ~550 | Skills | Domain expertise on-demand |
+| [v5](./v5_mcp_agent.py) | ~600 | Async MCP | Connect to external world |
 
 ## Quick Start
 
@@ -49,6 +50,7 @@ python v1_basic_agent.py # Core agent loop
 python v2_todo_agent.py  # + Todo planning
 python v3_subagent.py    # + Subagents
 python v4_skills_agent.py # + Skills
+python v5_mcp_agent.py   # + MCP (async, full features)
 ```
 
 ## The Core Pattern
@@ -76,6 +78,8 @@ learn-claude-code/
 ├── v2_todo_agent.py       # ~300 lines: + TodoManager
 ├── v3_subagent.py         # ~450 lines: + Task tool, agent registry
 ├── v4_skills_agent.py     # ~550 lines: + Skill tool, SkillLoader
+├── v5_mcp_agent.py        # ~600 lines: + MCP client, async architecture
+├── mcp_config.json        # Example MCP server configuration
 ├── skills/                # Example skills (for learning)
 └── docs/                  # Detailed explanations (EN + ZH)
 ```
@@ -122,6 +126,9 @@ Task tool spawns isolated child agents. Context stays clean.
 ### v4: Skills Mechanism
 SKILL.md files provide domain expertise on-demand. Knowledge as a first-class citizen.
 
+### v5: Async MCP
+MCP client connects to external services (databases, APIs, remote systems). Async architecture enables real I/O.
+
 ## Deep Dives
 
 **Technical tutorials (docs/):**
@@ -133,9 +140,10 @@ SKILL.md files provide domain expertise on-demand. Knowledge as a first-class ci
 | [v2: Structured Planning](./docs/v2-structured-planning.md) | [v2: 结构化规划](./docs/v2-结构化规划.md) |
 | [v3: Subagent Mechanism](./docs/v3-subagent-mechanism.md) | [v3: 子代理机制](./docs/v3-子代理机制.md) |
 | [v4: Skills Mechanism](./docs/v4-skills-mechanism.md) | [v4: Skills 机制](./docs/v4-Skills机制.md) |
+| [v5: Async MCP](./docs/v5-mcp-client.md) | [v5: MCP 客户端](./docs/v5-MCP客户端.md) |
 
 **Original articles (articles/) - Chinese only, social media style:**
-- [v0文章](./articles/v0文章.md) | [v1文章](./articles/v1文章.md) | [v2文章](./articles/v2文章.md) | [v3文章](./articles/v3文章.md) | [v4文章](./articles/v4文章.md)
+- [v0文章](./articles/v0文章.md) | [v1文章](./articles/v1文章.md) | [v2文章](./articles/v2文章.md) | [v3文章](./articles/v3文章.md) | [v4文章](./articles/v4文章.md) | [v5文章](./articles/v5文章.md)
 - [上下文缓存经济学](./articles/上下文缓存经济学.md) - Context Caching Economics for Agent Developers
 
 ## Related Projects
